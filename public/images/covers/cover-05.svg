@@ -1,0 +1,26 @@
+<svg width="1000" height="600" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#141b2e"/>
+    </linearGradient>
+    <radialGradient id="p5" cx="75%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c5" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid5" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="blur5"><feGaussianBlur stdDeviation="42"/></filter>
+  </defs>
+  <rect width="1000" height="600" fill="url(#bg5)"/>
+  <rect width="1000" height="600" fill="url(#grid5)"/>
+  <g filter="url(#blur5)">
+    <circle cx="750" cy="360" r="190" fill="url(#p5)"/>
+    <circle cx="200" cy="150" r="240" fill="url(#c5)"/>
+  </g>
+</svg>
